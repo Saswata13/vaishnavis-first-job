@@ -1,0 +1,13 @@
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+backgroundColor = "#07080f"
